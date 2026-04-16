@@ -79,7 +79,7 @@ The notebook in [vectorless-RAG.ipynb](vectorless-RAG.ipynb) follows this pipeli
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/HiteshM2107/VectorLess-RAG
 cd "Vectorless RAG"
 ```
 
