@@ -3,6 +3,7 @@
 An end-to-end notebook project that demonstrates a reasoning-based Retrieval-Augmented Generation pipeline without a vector database and without arbitrary chunking.
 
 Instead of splitting a document into fixed-size chunks and retrieving by embedding similarity, this project uses a tree-structured document index so an LLM can reason over the document's hierarchy, identify the most relevant sections, and generate grounded answers with citations.
+Read the medium article- http://bit.ly/4dNy13b
 
 ## Overview
 
